@@ -5,7 +5,7 @@ Technologies: XAML (WPF & Silverlight), Webcam, QR code recognition.
 
 ### Installations
 
-Dolce Vita (GriikBuffet) at Anti-Design 2014 (Technopolis, Athens)
+Dolce Vita (GriikBuffet) at [http://www.technopolis-athens.com/web/guest/events/~/eventsbrowser/15097/29/0/0?p_p_action=1&_bs_events_browser_loadaction=view&_bs_events_browser_eventStartDate=16%2F01%2F2014&_bs_events_browser_eventEndDate=15%2F02%2F2014&_bs_events_browser_redirect=%2Fweb%2Fguest%2Fevents%2F~%2Ftopic%2F29&](Anti-Design 2014) (Technopolis, Athens)
 
 ### Software
 
