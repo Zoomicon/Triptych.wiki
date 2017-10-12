@@ -5,7 +5,8 @@ Technologies: XAML (WPF & Silverlight), Webcam, QR code recognition.
 
 ### Installations
 
-* Dolce Vita (GriikBuffet) at Anti-Design 2014 (Technopolis, Athens) - https://github.com/Zoomicon/Triptych/wiki/Dolce-Vita
+* Dolce Vita (GriikBuffet) at Anti-Design 2014 (Technopolis, Athens)
+https://github.com/Zoomicon/Triptych/wiki/Dolce-Vita
 
 ### Software
 
