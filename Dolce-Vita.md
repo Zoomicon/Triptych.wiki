@@ -28,7 +28,7 @@ DOLCE VITA
 
 Hardware implementation:
 
-TODO: add photos
+http://griik.gr/DolceVita/index.html
 
 Software Implementation:
 
