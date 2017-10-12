@@ -1,5 +1,6 @@
-Installation at Anti-Design 2014 (Technopolis, Athens) - http://griik.gr/DolceVita/index.html
-
+Installation at Anti-Design 2014 (Technopolis, Athens)
+* http://griik.gr/DolceVita/index.html
+* http://www.technopolis-athens.com/web/guest/events/~/eventsbrowser/15097/29/0/0
 
 DOLCE VITA
 Konstantinos Grivas, Natasa Kyriakidi, (griik architects), Irene Mavrommati, George Birbilis
