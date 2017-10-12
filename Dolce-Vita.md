@@ -26,11 +26,11 @@ DOLCE VITA
 
 ----
 
-Hardware implementation:
+## Hardware implementation:
 
 http://griik.gr/DolceVita/index.html
 
-Software Implementation:
+## Software Implementation:
 
 Uses the desktop (WPF) application of Triptych with the following thematic image subfolders that match the images drawn on top of the respective dishes used to carry (under them) respective QR markers: Boat, CarafeWater, CarafeWine, CardGames, Clock, FishDish, FruitBowl, GilbeyFine, Glasses, Globe, Guitar, HorseRiding, Napoleon, ScotsCognac, Smoking, TableLamp, Train. There is also the Startup folder that contains black-and-white retro images that are shown when the installation starts up and before any user has interacted with it.
 
