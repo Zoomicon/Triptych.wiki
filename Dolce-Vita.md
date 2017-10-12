@@ -32,7 +32,7 @@ TODO: add photos
 
 Software Implementation:
 
-    Uses the desktop (WPF) application of Triptych with the following thematic image subfolders that match the images drawn on top of the respective dishes used to carry (under them) respective QR markers: Boat, CarafeWater, CarafeWine, CardGames, Clock, FishDish, FruitBowl, GilbeyFine, Glasses, Globe, Guitar, HorseRiding, Napoleon, ScotsCognac, Smoking, TableLamp, Train. There is also the Startup folder that contains black-and-white retro images that are shown when the installation starts up and before any user has interacted with it.
+Uses the desktop (WPF) application of Triptych with the following thematic image subfolders that match the images drawn on top of the respective dishes used to carry (under them) respective QR markers: Boat, CarafeWater, CarafeWine, CardGames, Clock, FishDish, FruitBowl, GilbeyFine, Glasses, Globe, Guitar, HorseRiding, Napoleon, ScotsCognac, Smoking, TableLamp, Train. There is also the Startup folder that contains black-and-white retro images that are shown when the installation starts up and before any user has interacted with it.
 
 The middle image is changing with a 4-sec delay, white the left/right image parts change with a 9-sec delay.
 
